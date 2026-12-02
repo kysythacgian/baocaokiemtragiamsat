@@ -1,0 +1,4 @@
+# Sao chép thành .dev.vars để chạy thử trên máy (npx wrangler dev). KHÔNG commit .dev.vars
+GAS_URL=https://script.google.com/macros/s/XXXXXXXX/exec
+GAS_TOKEN=chuoi-ngau-nhien-dai
+ALLOWED_ORIGINS=http://localhost:8787
