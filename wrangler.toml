@@ -1,0 +1,15 @@
+name = "baocaokiemtragiamsat"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Chỉ chạy Worker cho /api/*, còn lại phục vụ thẳng file tĩnh trong public/
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+# Biến KHÔNG nhạy cảm
+[vars]
+ALLOWED_ORIGINS = "https://baocaokiemtragiamsat.thanhkhe.workers.dev"
+
+# GAS_URL và GAS_TOKEN là Secret: đặt trên Cloudflare, KHÔNG ghi vào đây.
